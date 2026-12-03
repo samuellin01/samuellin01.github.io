@@ -2,7 +2,12 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Engineer, Meta &middot; Incoming Founding Engineer, Infravana
+# TODO(Samuel): remove the under-construction banner (the <span> line) once the placeholders are replaced.
+subtitle: >
+  <span style="display: block; margin: 0.75rem 0 1rem; padding: 1rem 1.25rem; background: #ffc107; color: #212529;
+  border: 3px solid #e0a800; border-radius: 6px; font-size: 1.35rem; font-weight: 700; text-align: center;">
+  🚧 This website is under construction. Some details below are placeholders and will be updated soon. 🚧</span>
+  Research Engineer, Meta &middot; Incoming Founding Engineer, Infravana
 
 profile:
   align: right
