@@ -1,9 +1,9 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+# Map a BibTeX `abbr` value to a badge color and/or venue URL.
+"SIGCOMM":
+  color: "#2b5a8a"
+"SIGMETRICS":
+  color: "#2b5a8a"
+"Preprint":
+  color: "#6c757d"
+"Under review":
+  color: "#6c757d"

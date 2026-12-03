@@ -2,33 +2,69 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Research Engineer, Meta &middot; Incoming Founding Engineer, Infravana
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: prof_pic.jpg # TODO(Samuel): replace assets/img/prof_pic.jpg with your headshot
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p><a href="mailto:samuellin0220@gmail.com">samuellin0220@gmail.com</a></p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+# Sections are rendered in the page body below (not via the layout flags) so they appear in the order
+# About, News, Selected Publications, Projects, CV, Contact, using only jekyll-scholar and jekyll-socials tags.
+selected_papers: false
+social: false
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false
+  scrollable: false
+  limit: # show all news items
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I'm a Research Engineer at Meta in the Backbone and Datacenter Planning org, where I have worked as a contractor since October 2024.
+My research focuses on LLM and multi-agent systems, retrieval-augmented generation (RAG), network telemetry and schemas, and agent evaluation.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+On January 1, 2027, I will join Infravana as a Founding Engineer / Member of Technical Staff.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I received my A.B. in Computer Science from Harvard in 2024, _cum laude_. My thesis was advised by Minlan Yu.
+
+## News
+
+<div class="news">
+  <table class="table table-sm table-borderless">
+    {% assign news_items = site.news | sort: "date" | reverse %}
+    {% for item in news_items %}
+      <tr>
+        <th scope="row" style="width: 20%; white-space: nowrap">{{ item.date | date: "%b %Y" }}</th>
+        <td>{{ item.content | remove: "<p>" | remove: "</p>" }}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>
+
+## Selected Publications
+
+<div class="publications">
+{% bibliography --group_by none --query @*[selected=true]* %}
+</div>
+
+## Projects / Code
+
+<!-- TODO(Samuel): add repository or project links for each item. -->
+
+- **SWE-Bench-Pro evaluation infrastructure for Confucius Code Agent.** The harness used to measure the agent's 59.0% Resolve@1 with GPT-5.2.
+- **PathRAG retriever.** Retrieval for AI agents that author a hyperscale network's models; improves Recall@10 by 5.3%.
+- **Mosaic.** A graph-based persistent semantic layer; improves accuracy by 14% and reduces discovery effort by 47%.
+
+## CV
+
+My CV is available as a [PDF]({{ '/assets/pdf/cv.pdf' | relative_url }}).
+
+## Contact
+
+<div class="social">
+  <div class="contact-icons">{% social_links %}</div>
+  <div class="contact-note">{{ site.contact_note }}</div>
+</div>
