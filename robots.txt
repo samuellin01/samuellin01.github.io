@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://samuellin01.github.io/sitemap.xml
