@@ -1,63 +1,46 @@
 ---
 ---
 
-% Selected publications. Entries with selected={true} appear on the homepage.
+% Selected publications, shown on the homepage in the order listed here.
 %
-% TODO(Samuel): every entry below needs (1) the full title, (2) the complete
-% author list in order, and (3) any paper / arXiv / code links. Until then the
-% author field is the placeholder "Lin, Samuel and others", which renders as
-% "Samuel Lin et al." and would wrongly suggest first authorship. Do not
-% publish with these placeholders.
+% TODO(Samuel): add `author = {...}` to each entry with the full author list in order
+% (e.g. {Lin, Samuel and Doe, Jane}). Your name is bolded automatically, and co-authors
+% listed in _data/coauthors.yml get linked. Until then no author line is shown,
+% rather than a placeholder.
 %
-% Optional link fields the theme renders as buttons:
-%   pdf = {https://...}  arxiv = {2501.01234}  code = {https://github.com/...}  html = {https://...}
+% Link buttons appear only for fields that are present:
+%   arxiv = {2501.01234}  pdf = {https://...}  code = {https://...}  website = {https://...}  html = {https://...}
+% Awards / notes: award_name = {Oral} plus award = {...}.
+% Teaser image: put the figure in assets/img/publication_preview/ and set preview = {file.png};
+% placeholder.png is a plain grey box used until a real figure is available.
+%
+% Two more papers (NSDI 2027 Fall submission, SIGMETRICS PER 2025) are kept in
+% _bibliography/pending.bib.txt until their titles are confirmed.
 
-@inproceedings{lin2026confuciuscodeagent,
+@article{lin2026confuciuscodeagent,
   abbr            = {Preprint},
   title           = {Confucius Code Agent},
-  author          = {Lin, Samuel and others},
-  booktitle       = {Preprint},
+  journal         = {Preprint},
   year            = {2026},
   additional_info = {. A coding agent that reaches 59.0\% Resolve@1 on SWE-Bench-Pro with GPT-5.2; I built its SWE-Bench-Pro evaluation infrastructure.},
+  preview         = {placeholder.png},
   selected        = {true}
 }
 
-@inproceedings{lin2026mosaic,
+@article{lin2026mosaic,
   abbr            = {Under review},
   title           = {Mosaic},
-  author          = {Lin, Samuel and others},
-  booktitle       = {Submitted to MLSys 2027},
-  year            = {2026},
+  journal         = {Under submission to MLSys 2027},
   additional_info = {. A graph-based persistent semantic layer that improves accuracy by 14\% and reduces discovery effort by 47\%.},
-  selected        = {true}
-}
-
-@inproceedings{lin2026nsdi,
-  abbr            = {Under review},
-  title           = {TODO: title of the NSDI 2027 Fall submission},
-  author          = {Lin, Samuel and others},
-  booktitle       = {Submitted to NSDI 2027 (Fall)},
-  year            = {2026},
-  additional_info = {. AI agents that help author the models of a hyperscale network; our PathRAG retriever improves Recall@10 by 5.3\%.},
+  preview         = {placeholder.png},
   selected        = {true}
 }
 
 @inproceedings{lin2025confucius,
-  abbr            = {SIGCOMM},
-  title           = {Confucius Framework},
-  author          = {Lin, Samuel and others},
-  booktitle       = {Proceedings of ACM SIGCOMM 2025},
-  year            = {2025},
-  additional_info = {. TODO: one plain-English sentence about this paper.},
-  selected        = {true}
-}
-
-@article{lin2025sigmetrics,
-  abbr            = {SIGMETRICS},
-  title           = {TODO: title of the SIGMETRICS PER 2025 paper},
-  author          = {Lin, Samuel and others},
-  journal         = {ACM SIGMETRICS Performance Evaluation Review (PER)},
-  year            = {2025},
-  additional_info = {. TODO: one plain-English sentence about this paper.},
-  selected        = {true}
+  abbr      = {SIGCOMM},
+  title     = {Confucius Framework},
+  booktitle = {Proceedings of ACM SIGCOMM},
+  year      = {2025},
+  preview   = {placeholder.png},
+  selected  = {true}
 }

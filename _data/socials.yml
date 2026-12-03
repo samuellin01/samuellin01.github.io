@@ -1,9 +1,12 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-email: samuellin0220@gmail.com
-scholar_userid: # TODO(Samuel): Google Scholar user ID, the `user=` value in your profile URL
-orcid_id: # TODO(Samuel): ORCID iD, e.g. 0000-0000-0000-0000
-github_username: samuellin01 # inferred from this repo's git remote; confirm
+#
+# The homepage header renders its own icon row from these values and skips any that are empty,
+# so an icon only appears once its ID is filled in.
+# TODO(Samuel): uncomment and fill in once you have them.
+# scholar_userid: # Google Scholar user ID, the `user=` value in your profile URL
+# orcid_id: # ORCID iD, e.g. 0000-0000-0000-0000
+github_username: samuellin01
 linkedin_username: samuellin01
-cv_pdf: /assets/pdf/cv.pdf # TODO(Samuel): add assets/pdf/cv.pdf
+email: samuellin0220@gmail.com

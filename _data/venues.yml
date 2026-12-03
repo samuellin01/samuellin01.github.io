@@ -1,9 +1,10 @@
 # Map a BibTeX `abbr` value to a badge color and/or venue URL.
+# All venues share one muted accent so the badges stay quiet.
 "SIGCOMM":
-  color: "#2b5a8a"
+  color: "#1f5f8b"
 "SIGMETRICS":
-  color: "#2b5a8a"
+  color: "#1f5f8b"
 "Preprint":
-  color: "#6c757d"
+  color: "#1f5f8b"
 "Under review":
-  color: "#6c757d"
+  color: "#1f5f8b"

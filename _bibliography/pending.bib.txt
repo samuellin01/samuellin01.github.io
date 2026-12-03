@@ -1,0 +1,20 @@
+% Not rendered: jekyll-scholar only reads papers.bib. Move an entry into papers.bib once
+% its title, authors and summary are confirmed.
+
+@article{lin2026nsdi,
+  abbr            = {Under review},
+  title           = {TODO: title of the NSDI 2027 Fall submission},
+  journal         = {Under submission to NSDI 2027 (Fall)},
+  additional_info = {. AI agents that help author the models of a hyperscale network; our PathRAG retriever improves Recall@10 by 5.3\%.},
+  preview         = {placeholder.png},
+  selected        = {true}
+}
+
+@article{lin2025sigmetrics,
+  abbr     = {SIGMETRICS},
+  title    = {TODO: title of the SIGMETRICS PER 2025 paper},
+  journal  = {ACM SIGMETRICS Performance Evaluation Review (PER)},
+  year     = {2025},
+  preview  = {placeholder.png},
+  selected = {true}
+}
