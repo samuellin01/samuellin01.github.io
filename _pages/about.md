@@ -253,18 +253,6 @@ latest_posts:
       height: 180px;
     }
   }
-  /* Own name in author lists: bold, no underline, links to the homepage (link added by the script below). */
-  #publications .author > em {
-    border-bottom: none !important;
-    font-style: normal;
-    font-weight: 700;
-  }
-  #publications .author > em > a.sl-self,
-  #publications .author > em > a.sl-self:hover {
-    color: inherit !important;
-    border-bottom: none !important;
-    text-decoration: none !important;
-  }
   /* Two-way theme toggle: show the sun in light mode and the moon in dark mode (no "system" icon). */
   #light-toggle #light-toggle-system {
     display: none !important;
@@ -276,6 +264,14 @@ latest_posts:
   html[data-theme="dark"] #light-toggle #light-toggle-light,
   html:not([data-theme="dark"]) #light-toggle #light-toggle-dark {
     display: none !important;
+  }
+  /* The name at the top links to the homepage; looks like plain text (link added by the script below). */
+  .post-header h1 a.sl-name,
+  .post-header h1 a.sl-name:hover,
+  .post-header h1 a.sl-name:focus {
+    color: inherit !important;
+    text-decoration: none !important;
+    border-bottom: none !important;
   }
   /* Whole name in one weight (the theme's default bolds only the first name). */
   .post-header h1,
@@ -386,6 +382,21 @@ latest_posts:
   })();
 
   (function () {
+    /* Make the big name at the top of the page a link to the homepage. */
+    var h1 = document.querySelector(".post-header h1.post-title") || document.querySelector(".post-header h1");
+    if (!h1 || h1.querySelector("a")) {
+      return;
+    }
+    var a = document.createElement("a");
+    a.className = "sl-name";
+    a.href = "{{ site.url }}{{ site.baseurl }}/";
+    while (h1.firstChild) {
+      a.appendChild(h1.firstChild);
+    }
+    h1.appendChild(a);
+  })();
+
+  (function () {
     /* The theme uses the image file name as a teaser's alt text; describe the figure instead. */
     var alts = {
       "cca.png": "Confucius Code Agent architecture: an orchestrator and extensions sharing long-term memory and acting on the environment",
@@ -399,24 +410,6 @@ latest_posts:
       } else if (file === "placeholder.png") {
         imgs[i].alt = "";
       }
-    }
-  })();
-
-  (function () {
-    /* The theme marks the site owner's name in author lists with <em>; turn it into a link to the homepage. */
-    var home = "{{ site.url }}{{ site.baseurl }}/";
-    var ems = document.querySelectorAll("#publications .author > em");
-    for (var i = 0; i < ems.length; i++) {
-      if (ems[i].querySelector("a") || !/\bLin\b/.test(ems[i].textContent)) {
-        continue;
-      }
-      var a = document.createElement("a");
-      a.className = "sl-self";
-      a.href = home;
-      while (ems[i].firstChild) {
-        a.appendChild(ems[i].firstChild);
-      }
-      ems[i].appendChild(a);
     }
   })();
 
