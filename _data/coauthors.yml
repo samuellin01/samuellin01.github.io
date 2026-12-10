@@ -1,0 +1,5 @@
+# Map coauthor last names to profile URLs so their names are linked in publications.
+# Example:
+# "yu":
+#   - firstname: ["Minlan", "M."]
+#     url: https://example.com
