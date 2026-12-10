@@ -303,7 +303,7 @@ latest_posts:
         {% if socials.orcid_id %}<a href="https://orcid.org/{{ socials.orcid_id }}">ORCID</a>{% endif %}
         {% if socials.github_username %}<a href="https://github.com/{{ socials.github_username }}">GitHub</a>{% endif %}
         {% if socials.linkedin_username %}<a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}">LinkedIn</a>{% endif %}
-        {% if socials.email %}<a href="mailto:{{ socials.email }}" title="{{ socials.email }}">Email</a>{% endif %}
+        <a id="sl-email" href="#">Email</a>
       </div>
     </div>
     <div class="sl-bio-media">
@@ -472,5 +472,17 @@ latest_posts:
       btn.title = "Toggle dark mode";
       btn.setAttribute("aria-label", "Toggle dark mode");
     }
+  })();
+
+  (function () {
+    /* The email address is stored reversed and assembled here, so it never appears as plain text
+       in the page source or the repo, where address-harvesting bots look for it. */
+    var a = document.getElementById("sl-email");
+    if (!a) {
+      return;
+    }
+    var e = "moc.liamg@0220nilleumas".split("").reverse().join("");
+    a.href = "mailto:" + e;
+    a.title = e;
   })();
 </script>

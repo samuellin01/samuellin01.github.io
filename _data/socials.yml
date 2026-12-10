@@ -1,9 +1,4 @@
-# this file contains the social media links and usernames of the author
-# the socials will be displayed in the order they are defined here
-# for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-#
-# The homepage header renders its own icon row (Scholar, ORCID, GitHub, LinkedIn, Email) from these values
-# and skips any that are empty or missing.
+# Profile links shown on the homepage; empty or missing entries are skipped.
+# The email address is not kept here: _pages/about.md assembles it in JavaScript so bots can't scrape it.
 scholar_userid: aijNm8oAAAAJ
 linkedin_username: samuellin01
-email: samuellin0220@gmail.com
