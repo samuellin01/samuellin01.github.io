@@ -386,6 +386,23 @@ latest_posts:
   })();
 
   (function () {
+    /* The theme uses the image file name as a teaser's alt text; describe the figure instead. */
+    var alts = {
+      "cca.png": "Confucius Code Agent architecture: an orchestrator and extensions sharing long-term memory and acting on the environment",
+      "confucius.png": "Confucius framework architecture: applications built on network tool DSLs, primitives and basic operators, with a validation layer"
+    };
+    var imgs = document.querySelectorAll("#publications img");
+    for (var i = 0; i < imgs.length; i++) {
+      var file = (imgs[i].getAttribute("src") || "").split("/").pop();
+      if (alts[file]) {
+        imgs[i].alt = alts[file];
+      } else if (file === "placeholder.png") {
+        imgs[i].alt = "";
+      }
+    }
+  })();
+
+  (function () {
     /* The theme marks the site owner's name in author lists with <em>; turn it into a link to the homepage. */
     var home = "{{ site.url }}{{ site.baseurl }}/";
     var ems = document.querySelectorAll("#publications .author > em");
