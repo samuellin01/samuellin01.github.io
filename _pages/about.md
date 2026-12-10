@@ -181,7 +181,9 @@ latest_posts:
     background: var(--sl-accent) !important;
     text-decoration: none;
   }
-  @media (min-width: 768px) {
+  /* Teaser beside the text from 576px up (the theme's own column is too narrow on large phones);
+     stacked, figure above text, on phones. */
+  @media (min-width: 576px) {
     #publications ol.bibliography > li > .row > div:first-child {
       flex: 0 0 30%;
       max-width: 30%;
@@ -189,6 +191,16 @@ latest_posts:
     #publications ol.bibliography > li > .row > div:nth-child(2) {
       flex: 1 1 0;
       max-width: none;
+    }
+  }
+  @media (max-width: 575.98px) {
+    #publications ol.bibliography > li > .row > div:first-child,
+    #publications ol.bibliography > li > .row > div:nth-child(2) {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+    #publications ol.bibliography > li > .row > div:first-child {
+      margin-bottom: 0.75rem;
     }
   }
   /* Every teaser gets the same 3:2 frame; figures are scaled to fit (never cropped) on white. */
